@@ -1,0 +1,38 @@
+{
+  "annual_leave": {
+    "description": "Annual leave is paid time off work granted by employers to employees to be used for whatever the employee wishes.",
+    "duration": "Up to 30 days per year",
+    "requirements": "Must be requested at least 2 weeks in advance",
+    "approval": "Requires manager approval"
+  },
+  "sick_leave": {
+    "description": "Sick leave is time off from work that workers can use to stay home to address their health and safety needs without losing pay.",
+    "duration": "Up to 14 days per year",
+    "requirements": "Medical certificate required for more than 3 days",
+    "approval": "Automatic for up to 3 days, manager approval for longer"
+  },
+  "maternity_leave": {
+    "description": "Maternity leave is a period of absence from work granted to a mother before and after the birth of her child.",
+    "duration": "Up to 6 months",
+    "requirements": "Medical certificate and birth certificate",
+    "approval": "HR approval required"
+  },
+  "paternity_leave": {
+    "description": "Paternity leave is time off work granted to fathers around the time their child is born.",
+    "duration": "Up to 2 weeks",
+    "requirements": "Birth certificate",
+    "approval": "Manager approval"
+  },
+  "emergency_leave": {
+    "description": "Emergency leave is granted for urgent personal matters that require immediate attention.",
+    "duration": "Up to 5 days",
+    "requirements": "Valid reason and documentation",
+    "approval": "Manager approval"
+  },
+  "personal_leave": {
+    "description": "Personal leave is time off for personal reasons not covered by other leave types.",
+    "duration": "Up to 10 days per year",
+    "requirements": "Must be requested in advance",
+    "approval": "Manager approval"
+  }
+}
